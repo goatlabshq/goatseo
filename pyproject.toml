@@ -1,6 +1,6 @@
 [project]
 name = "goatseo-workspace"
-version = "0.1.2"
+version = "0.1.3"
 description = "Development workspace for the GoatSEO packages."
 readme = "README.md"
 license = "MIT"
