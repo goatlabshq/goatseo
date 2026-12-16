@@ -27,9 +27,9 @@ fastapi = ["goatseo-fastapi==0.1.2"] # x-release-please-version
 flask = ["goatseo-flask==0.1.2"] # x-release-please-version
 
 [project.urls]
-Homepage = "https://github.com/goatlabshq/goatseo"
-Documentation = "https://goatlabshq.github.io/goatseo/"
-Issues = "https://github.com/goatlabshq/goatseo/issues"
+Homepage = "https://github.com/karakosystems/goatseo"
+Documentation = "https://karakosystems.github.io/goatseo/"
+Issues = "https://github.com/karakosystems/goatseo/issues"
 
 [build-system]
 requires = ["uv_build>=0.12,<0.14"]

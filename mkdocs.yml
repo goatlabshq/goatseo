@@ -1,8 +1,8 @@
 site_name: GoatSEO
 site_description: The type-safe SEO toolkit for Python.
-repo_url: https://github.com/goatlabshq/goatseo
-site_url: https://goatlabshq.github.io/goatseo/
-repo_name: goatlabshq/goatseo
+repo_url: https://github.com/karakosystems/goatseo
+site_url: https://karakosystems.github.io/goatseo/
+repo_name: karakosystems/goatseo
 edit_uri: edit/main/docs/
 strict: true
 
