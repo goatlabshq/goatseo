@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/karakosystems/goatseo/compare/v0.1.2...v0.1.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* point project links to karakosystems ([#16](https://github.com/karakosystems/goatseo/issues/16)) ([b7220a3](https://github.com/karakosystems/goatseo/commit/b7220a3919b7a1260692df314217e3f2138c8e4a))
+
 ## [0.1.2](https://github.com/goatlabshq/goatseo/compare/v0.1.1...v0.1.2) (2026-11-25)
 
 
